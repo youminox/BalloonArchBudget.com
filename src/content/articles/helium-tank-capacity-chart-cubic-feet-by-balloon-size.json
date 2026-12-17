@@ -1,0 +1,163 @@
+{
+  "id": 190,
+  "type": "informational",
+  "cluster": "balloon-count-and-sizing-math",
+  "slug": "helium-tank-capacity-chart-cubic-feet-by-balloon-size",
+  "primaryKeyword": "how many balloons does a helium tank fill",
+  "secondaryKeywords": [
+    "helium cubic feet chart",
+    "Balloon Time jumbo fill count",
+    "40 inch foil helium usage",
+    "36 inch jumbo lift math"
+  ],
+  "title": "Helium Tank Capacity Chart: Cubic Feet per 11\", 16\" & 40\" Foil",
+  "metaDescription": "Avoid half-empty event deliveries. Check exact cubic-foot helium usage per 11\" latex, 16\" orb, 36\" jumbo, and 40\" number across home and pro tanks.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "author": "BalloonArchBudget Editorial Team",
+  "wordCount": 1287,
+  "readTimeMinutes": 6,
+  "directAnswer": "To calculate how many balloons does a helium tank fill, divide usable cylinder cubic feet by balloon volume. An 11-inch latex balloon needs 0.50 cu ft, a 16-inch latex needs 1.5 cu ft, and a 40-inch foil uses 2.1 cu ft. A 14.9 cu ft Balloon Time Jumbo Tank fills roughly 28 eleven-inch balloons or 7 forty-inch foils.",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Balloon Time Jumbo Tank",
+    "Ultra Hi-Float 24oz",
+    "Anagram 40-Inch Foils"
+  ],
+  "comparisonTable": {
+    "caption": "Helium Cubic Feet Chart: Volume, Lift & Tank Fill Counts",
+    "headers": [
+      "Balloon Size & Type",
+      "Helium Volume (cu ft)",
+      "Net Lift (grams)",
+      "Balloon Time Jumbo (14.9 cu ft)",
+      "80 cu ft Steel Tank"
+    ],
+    "rows": [
+      [
+        "11\" Commercial Latex",
+        "0.50 cu ft",
+        "10–11 g",
+        "28–29 balloons",
+        "155–160 balloons"
+      ],
+      [
+        "16\" Latex / 17\" Tuftex",
+        "1.50 cu ft",
+        "30–34 g",
+        "9–10 balloons",
+        "50–53 balloons"
+      ],
+      [
+        "18\" Standard Foil",
+        "0.50 cu ft",
+        "4–6 g",
+        "28–29 balloons",
+        "155–160 balloons"
+      ],
+      [
+        "40\" Anagram Number Foil",
+        "2.10 cu ft",
+        "28–35 g",
+        "6–7 balloons",
+        "36–38 balloons"
+      ],
+      [
+        "24\" Commercial Latex",
+        "5.00 cu ft",
+        "115–125 g",
+        "2–3 balloons",
+        "15–16 balloons"
+      ],
+      [
+        "36\" Tuftex Jumbo Latex",
+        "15.00 cu ft",
+        "360–380 g",
+        "0 (under-sized)",
+        "5 balloons"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "5-inch minis: Never fill Sempertex or Tuftex 5-inch balloons with helium; shell weight exceeds gas lift.",
+        "Box math vs. reality: A Balloon Time Jumbo Tank yields ~28 eleven-inch balloons, not 50 nine-inch minis.",
+        "Altitude penalty: Venues above 4,000 ft lose 10–15% air density, cutting net lift proportionally."
+      ],
+      "heading": "Helium Cubic Feet Chart and Lift Math",
+      "id": "helium-volume-and-lift-math",
+      "paragraphs": [
+        "Every helium cubic feet chart starts with two physical constants: sphere geometry and buoyancy. At sea level, one cubic foot of pure commercial helium generates roughly 28.2 grams of gross lift. Subtract the empty balloon shell, ribbon, and Ultra Hi-Float 24oz coating weight to find usable net lift. A standard 11-inch latex shell weighs about 3.2 grams, leaving 10 to 11 grams of upward pull from 0.50 cubic feet of gas.",
+        "Understanding 40 inch foil helium usage and 36 inch jumbo lift math prevents mid-setup tank shortages. Anagram 40-Inch Foils average 2.1 cubic feet per digit, though narrow shapes like the number 1 require 1.5 cubic feet while curved 8s pull closer to 2.3 cubic feet. Meanwhile, a 36-inch Tuftex latex sphere demands 15.0 cubic feet, generating roughly 423 grams gross lift and 360 to 380 grams net lift, nearly enough to hoist a light bouquet."
+      ],
+      "proTip": "Always budget a 10% helium reserve when quoting jobs; nozzle purge bursts and slightly over-inflated 11.5-inch latex quickly drain tight cylinder estimates."
+    },
+    {
+      "bullets": [
+        "Open valves slowly: Crack rental cylinder valves gradually while standing clear of the pressure gauge face.",
+        "Anchor with margin: Pair each weighted tabletop bouquet with at least 15 grams of ballast per 11-inch balloon.",
+        "Save helium for floaters: Inflate Fomcet arch garlands with an air blower, reserving gas for floating accents."
+      ],
+      "heading": "Step-by-Step Helium Rigging and Hi-Float Workflow",
+      "id": "precision-inflation-and-rigging-workflow",
+      "paragraphs": [
+        "Consistent float times start before opening the cylinder valve. For indoor latex orders needing 3-to-5-day hang time, prime your Ultra Hi-Float 24oz pump with the proper nozzle restrictor, then inject one calibrated drop deep into the uninflated balloon belly. Massage the latex gently for five seconds to coat the inner wall evenly while keeping the neck completely dry so hand-tying stays clean.",
+        "Always switch regulators based on balloon material. Standard tilt-valve brass nozzles work smoothly for Tuftex and Sempertex latex, which you should pass through a rigid 11-inch sizing box and slightly under-fill into a round silhouette before knotting. For Anagram 40-Inch Foils, attach an auto-shutoff foil regulator that stops flow near 0.5 PSI, protecting delicate heat-welded perimeter seams from bursting during final topping off."
+      ],
+      "proTip": "Weigh your anchor bags before delivery; three 11-inch balloons need a 45-gram weight minimum, while a 36-inch jumbo needs a 400-gram sandbag."
+    },
+    {
+      "bullets": [
+        "Disposable gas blend: Retail Balloon Time tanks hold ~80% helium, delivering 15% less net lift than pure rental gas.",
+        "Leaking foil valves: Smooth the self-sealing tail flat after unplugging the nozzle; never knot over the plastic stem.",
+        "Sinking treated latex: Excess Ultra Hi-Float 24oz gel drags down 11-inch balloons; reduce pump stroke volume next batch."
+      ],
+      "heading": "Common Helium Failure Modes and Field Fixes",
+      "id": "helium-failure-modes-and-fixes",
+      "paragraphs": [
+        "Over-inflating 11-inch latex is the fastest way to burn through cylinder capacity. Stretching an 11-inch balloon to 12.5 inches increases internal volume by 46 percent—jumping from 0.50 to 0.73 cubic feet—which cuts your Balloon Time jumbo fill count from 28 balloons down to 20. Always stop inflation the moment the neck begins pear-shaping and burp a little gas until the dome looks spherical.",
+        "Thermal swings ruin outdoor foil and treated latex setups faster than pinholes. Cold morning air contracts helium inside Anagram 40-Inch Foils, leaving numbers wrinkly until midday sun expands the gas and pops taut seams. Conversely, hot vehicle transport causes Hi-Float-treated latex to cure unevenly or burst. Inflate outdoor foils to 90 percent firmness in shade, and haul bouquets inside climate-controlled vans rather than uninsulated trailers."
+      ],
+      "proTip": "Check tank pressure with a regulator gauge before leaving your studio; a 2,000 PSI 80 cu ft tank at 1,000 PSI holds half volume."
+    },
+    {
+      "heading": "US Decorator Cylinder Benchmarks and Cost Math",
+      "id": "us-decorator-cylinder-and-cost-benchmarks",
+      "paragraphs": [
+        "Pricing helium work profitably requires tracking gas cost per cubic foot across retail and welding-supply cylinders. A retail Balloon Time Jumbo Tank costs roughly $45 to $55 for 14.9 cubic feet, putting gas at $3.02 to $3.69 per cubic foot—or about $1.60 per 11-inch balloon. By comparison, an 80 cu ft rental cylinder from a local welding supplier typically runs $95 to $140 per fill, dropping cost to $1.19–$1.75 per cubic foot.",
+        "Smart decorators avoid burning expensive helium on structural builds by pairing small floating accents with air-filled frames. Inflate main garlands using a Lagenda B322 dual-nozzle timer inflator on Fomcet tubular stands, or mount air-filled Anagram 40-Inch Foils onto Art3d shimmer walls with UGlu Dashes. Reserve your rental helium strictly for floating ceiling installations, outdoor 36-inch jumbo markers, and weighted tabletop bouquets where clients gladly pay a 3x gas markup."
+      ],
+      "proTip": "Always charge a $15 to $25 cylinder-handling fee plus a 2.5x to 3x markup on helium cost to cover valve rentals and transport.",
+      "subParagraphs": [
+        "Keep a 14.9 cu ft Balloon Time Jumbo Tank in your kit strictly for on-site emergency foil top-offs. For regular weekend bookings, step up to an 80 cu ft steel tank (56 lbs) or a 244 cu ft high-volume cylinder (~135 lbs) strapped upright to a hand truck."
+      ],
+      "subheading": "Cylinder Sizing Cheat Sheet for Event Quotes"
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A 14.9 cubic foot Balloon Time Jumbo Tank realistically fills 28 to 29 standard 11-inch latex balloons at 0.50 cubic feet each. The retail box advertises 50 balloons because that count assumes small 9-inch latex balloons holding just 0.30 cubic feet, which float for under 10 hours indoors.",
+      "question": "How many 11-inch balloons does a Balloon Time Jumbo Tank actually fill?"
+    },
+    {
+      "answer": "Each 40-inch foil number uses roughly 2.1 cubic feet of helium on average, though narrow shapes like 1 use 1.5 cubic feet. A 14.9 cubic foot Balloon Time Jumbo Tank fills 6 to 7 forty-inch foils, whereas an 80 cubic foot commercial rental cylinder fills 36 to 38 jumbo digits.",
+      "question": "How many 40-inch foil number balloons can one helium tank fill?"
+    },
+    {
+      "answer": "No, a single 14.9 cubic foot Balloon Time Jumbo Tank cannot properly fill a 36-inch latex balloon, which requires 15.0 cubic feet of gas for full diameter and proper lift. Attempting it leaves the jumbo latex under-inflated at roughly 34 inches with weak buoyancy; use an 80 cu ft rental tank instead.",
+      "question": "Can a disposable helium tank fill a 36-inch jumbo latex balloon?"
+    }
+  ],
+  "amazonProductFocus": "how many balloons does a helium tank fill",
+  "relatedSlugs": [
+    "best-balloon-sizer-boxes-folding-measuring-cubes",
+    "best-precision-sizing-tools-organic-garlands",
+    "zibi-11-hole-collapsible-sizer-vs-fomcet-acrylic-box",
+    "digital-timer-pump-vs-physical-sizer-box-speed-test"
+  ]
+}
