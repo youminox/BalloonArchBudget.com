@@ -85,13 +85,18 @@ export default function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/carlos-eden-lingan-borja/" className="hover:text-white transition-colors">
+                Site Owner (Charlie Lingan)
+              </Link>
+            </li>
+            <li>
               <Link href="/contact/" className="hover:text-white transition-colors">
                 Legal Notice &amp; Contact
               </Link>
             </li>
           </ul>
           <p className="mt-4 text-[11px] text-white/50">
-            Operated by {LEGAL_OWNER.name} ({LEGAL_OWNER.location}) ·{" "}
+            {LEGAL_OWNER.location} ·{" "}
             <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">
               {LEGAL_OWNER.email}
             </a>
@@ -100,9 +105,18 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="wrap py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-white/45">
-          <span>© 2026 {SITE_DOMAIN} · Owned by {LEGAL_OWNER.name}. All rights reserved.</span>
-          <span>100% Independent US Balloon Styling &amp; Budgeting Resource</span>
+        <div className="wrap py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-white/55">
+          <span>
+            © 2026 {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-white/35 underline-offset-2 hover:text-[#FF5A00] transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . All rights reserved.
+          </span>
+          <span className="text-white/45">100% Independent US Balloon Styling &amp; Budgeting Resource</span>
         </div>
       </div>
     </footer>
