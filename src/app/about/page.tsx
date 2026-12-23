@@ -58,9 +58,8 @@ export default function AboutPage() {
           </li>
           <li>
             <strong>Transparent Pricing &amp; Affiliate Standards:</strong> Our interactive calculator
-            models real US wholesale material prices and labor hours. Commercial links to Amazon use{" "}
-            <code>rel=&quot;nofollow sponsored&quot;</code> and are clearly disclosed at the top of
-            every review.
+            models real US wholesale material prices and labor hours. Commercial affiliate links to Amazon
+            are clearly disclosed at the top of every review.
           </li>
         </ul>
 

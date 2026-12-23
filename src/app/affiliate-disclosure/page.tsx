@@ -49,8 +49,7 @@ export default function AffiliateDisclosurePage() {
           We compare real balloon pumps, professional latex brands, metal arch stands, shimmer walls,
           lighting, and rigging adhesives based on technical specifications, load ratings, and value
           for US decorators. Brands cannot pay to alter rankings or suppress honest trade-offs. All
-          outgoing Amazon affiliate links carry <code>rel=&quot;nofollow sponsored&quot;</code> in
-          full compliance with Google Search Essentials and FTC guidelines.
+          outgoing Amazon affiliate links are clearly disclosed in full compliance with FTC guidelines.
         </p>
 
         <p>
